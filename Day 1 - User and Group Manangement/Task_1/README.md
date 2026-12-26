@@ -1,5 +1,3 @@
-
-
 # Task 1 – Create Department Groups
 
 ## Objective
